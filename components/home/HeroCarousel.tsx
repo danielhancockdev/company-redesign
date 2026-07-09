@@ -15,8 +15,8 @@ const slides = [
   },
   {
     title: "Headphone Collection",
-    subtitle: "Experience every detail of your music.",
-    image: "/images/banner3.jpg",
+    subtitle: "From studio precision to everyday listening—find your perfect headphones.",
+    image: "/images/carousel/headphonescaro.jpg",
   },
 ];
 
